@@ -123,6 +123,10 @@ export const ConfigRu: LocaleSpecificConfig<DefaultTheme.Config> = {
         ]
         },
         {
+        text: "Послесловие",
+        link: "/Afterword",
+        },
+        {
         text: "Ресурсы и источники",
         link: "/Resources",
         },
